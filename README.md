@@ -32,6 +32,3 @@ pip install -r requirements.txt
 streamlit run resumes.py
 ```
 
-### Notes
-- This README is specific to the resume critique application.
-- The general document QA app is maintained separately in `project2/`.
